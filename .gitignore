@@ -1,0 +1,12 @@
+# Maven build output
+KManuscript-dev/target/
+KManuscript-dev/dependency-reduced-pom.xml
+
+# jpackage output
+KManuscript-dev/output/
+
+# Distribution binaries (can be rebuilt from source)
+*.exe
+*.zip
+app/
+runtime/
