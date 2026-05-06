@@ -1,5 +1,7 @@
 # KManuscript 阅文作家助手
 
+[![Release](https://img.shields.io/github/v/release/Lotusland-Kioea/KManuscript)](https://github.com/Lotusland-Kioea/KManuscript/releases/latest)
+
 [阅文作家助手](https://write.qq.com) 官方不提供作品导出功能。  
 本工具帮助作者一键批量下载自己的稿件为 .txt，补全这一缺失环节。
 
