@@ -23,6 +23,10 @@
 
 下载完成后，文件会按 `书名/分卷/章节.txt` 的结构保存。
 
+## 致谢
+
+本项目基于 [ImAWriter](https://github.com/nICEnnnnnnnLee/ImAWriter) 优化重构而来，原作为 Python 版本。感谢原作者的开源贡献。
+
 ## 开发者
 
 源码位于 `KManuscript-dev/` 文件夹内，使用 Maven 构建（Java 17+）。
