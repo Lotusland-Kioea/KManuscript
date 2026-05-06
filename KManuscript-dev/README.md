@@ -1,6 +1,6 @@
 # KManuscript Java 版
 
-阅文作家助手 Java 版本，帮助作者从 `write.qq.com` 后台批量下载自己的稿件。
+[阅文作家助手](https://write.qq.com)（write.qq.com）官方不提供作品导出功能，本项目为其补全这一缺失环节，帮助作者一键批量下载自己的稿件为 .txt。
 
 ## 功能特性
 
