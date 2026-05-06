@@ -1,6 +1,6 @@
 # KManuscript 阅文作家助手
 
-帮助阅文作者从 `write.qq.com` 后台批量下载自己的稿件。
+帮助阅文作者从 [阅文作家助手](https://write.qq.com) 后台批量下载自己的稿件。
 
 ## 下载
 
@@ -12,7 +12,7 @@
 
 ## 快速开始
 
-1. 登录阅文作家助手网页端（https://write.qq.com），使用 QQ 账号登录
+1. 登录 [阅文作家助手网页端](https://write.qq.com)，使用 QQ 账号登录
 2. 打开需要下载的作品主页，从浏览器地址栏复制 CBID
    - URL 格式：`https://write.qq.com/portal/booknovels/chaptertmp/CBID/1234****5678/`
    - 复制 `CBID/` 后面的数字即可
