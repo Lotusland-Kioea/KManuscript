@@ -30,6 +30,16 @@
 
 本项目基于 [ImAWriter](https://github.com/nICEnnnnnnnLee/ImAWriter) 优化重构而来，原作为 Python 版本。感谢原作者的开源贡献。
 
+## 声明
+
+本项目为个人学习及辅助工具作品，旨在为阅文作家助手补全作品导出功能。
+
+感谢原作者 [ImAWriter](https://github.com/nICEnnnnnnnLee/ImAWriter) 的开源贡献。若原作者认为本项目存在侵权问题，请联系我删除。
+
+使用过程中如遇到 Bug 或有任何建议，欢迎通过以下方式联系：
+- 邮箱：1403256413@qq.com
+- GitHub Issues：点击右侧 Issues 提交
+
 ## 开发者
 
 源码位于 `KManuscript-dev/` 文件夹内，使用 Maven 构建（Java 17+）。
